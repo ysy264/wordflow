@@ -1,0 +1,22 @@
+# Gradle / Android build output
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local machine configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Claude local settings
+.claude/
+
+# Duplicate downloaded dictionary sources; the packaged asset is tracked via Git LFS.
+app/src/assets/
+
+# OS files
+.DS_Store
+Thumbs.db
